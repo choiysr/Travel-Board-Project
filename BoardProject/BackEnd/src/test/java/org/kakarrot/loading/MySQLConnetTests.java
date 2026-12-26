@@ -25,8 +25,8 @@ public class MySQLConnetTests {
         Connection con =
                 DriverManager.getConnection(
                         "jdbc:mysql://localhost:3306/bitdb?serverTimezone=Asia/Seoul&useSSL=false"
-                        ,"bit04"
-                        , "bit04"
+                        ,"YOUR_VALUE"
+                        , "YOUR_VALUE"
                 );
 
         log.info(con);
