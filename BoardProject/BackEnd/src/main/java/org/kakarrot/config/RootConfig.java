@@ -30,8 +30,8 @@ public class RootConfig {
 
         hikariConfig.setDriverClassName("com.mysql.cj.jdbc.Driver");
         hikariConfig.setJdbcUrl("jdbc:mysql://localhost:3306/jarvis?serverTimezone=Asia/Seoul&useSSL=false");
-        hikariConfig.setUsername("bit04");
-        hikariConfig.setPassword("1234");
+        hikariConfig.setUsername(System.getenv("DB_USERNAME"));
+        hikariConfig.setPassword(System.getenv("DB_PASSWORD"));
 
         HikariDataSource dataSource = new HikariDataSource(hikariConfig);
 
